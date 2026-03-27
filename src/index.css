@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #f8bbd0; /* Soft pink */
+  --color-secondary: #f5f5dc; /* Beige */
+  --color-accent: #ad1457; /* Deep pink */
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-gray-900;
+  }
+  
+  [dir="rtl"] {
+    font-family: "Inter", "Cairo", sans-serif;
+  }
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
